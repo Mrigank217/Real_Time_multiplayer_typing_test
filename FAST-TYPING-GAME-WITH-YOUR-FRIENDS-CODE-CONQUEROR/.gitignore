@@ -1,0 +1,101 @@
+node_modules# -----------------------
+# Node / Server
+# -----------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# optionally ignore local built server bundles
+dist/
+build-server/
+# runtime files
+coverage/
+.env
+.env.*        # ignore all env variants (keep .env.example in repo instead)
+.DS_Store
+*.log
+
+# -----------------------
+# React / Client
+# -----------------------
+# If you keep a client/ subfolder, these cover it too
+client/node_modules/
+client/build/
+client/.env
+client/.env.*         # client-specific env (REACT_APP_*)
+# local dev build
+client/.cache/
+# React Native / Expo caches (if ever used)
+.expo/
+*.expo-shared/
+
+# -----------------------
+# OS / Editor / IDE
+# -----------------------
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+# VSCode
+.vscode/
+# JetBrains (WebStorm, IntelliJ)
+.idea/
+# Sublime
+*.sublime-workspace
+# Editor temp files
+*~ 
+*.swp
+*.swo
+
+# -----------------------
+# Database / Service data
+# -----------------------
+# Local MongoDB DB files (if using a local db dir)
+data/
+data/db/
+# If you use sqlite for tests
+*.sqlite
+*.sqlite3
+
+# -----------------------
+# Build / Package managers
+# -----------------------
+# Parcel / Next / Gatsby / others
+.next/
+.cache/
+.cache-loader/
+.gatsby/
+# Static export folders
+out/
+public/build/
+
+# -----------------------
+# Tests / CI
+# -----------------------
+# Jest
+coverage/
+jest-junit.xml
+# Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/cache/
+
+# -----------------------
+# Containers / Docker
+# -----------------------
+# Ignore docker build artifacts and local docker envs
+docker-compose.override.yml
+docker-compose.*.local.yml
+.env.docker
+tmp/
+*.pid
+
+# -----------------------
+# Misc
+# -----------------------
+# Secrets that slipped into files
+secret-*.json
+# Local generated keys / certs
+*.pem
+*.key
